@@ -132,7 +132,7 @@ HTTP/1.1 401 Unauthorized
 - [Admin Panel — React](https://github.com/JermaineYao/mongo_shop_admin_panel)
 - [Backend API — Node.js / Express / MongoDB](https://github.com/JermaineYao/mongo_shop)
 
-## Environment Variables
+## Credential Management
 
 本專案透過環境變數管理資料庫連線、JWT 身分驗證、AWS S3 及郵件服務等相關設定。
 
